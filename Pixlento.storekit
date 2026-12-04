@@ -1,0 +1,51 @@
+{
+  "identifier" : "7C1F4A52",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "20.0",
+      "familyShareable" : false,
+      "internalID" : "6740000001",
+      "localizations" : [
+        {
+          "description" : "Dostęp do analityki breloków na 1 miesiąc",
+          "displayName" : "Pakiet 1 miesiąc",
+          "locale" : "pl"
+        }
+      ],
+      "productID" : "pakiet_1m",
+      "referenceName" : "Pakiet 1 miesiąc",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "90.0",
+      "familyShareable" : false,
+      "internalID" : "6740000002",
+      "localizations" : [
+        {
+          "description" : "Dostęp do analityki breloków na 6 miesięcy",
+          "displayName" : "Pakiet 6 miesięcy",
+          "locale" : "pl"
+        }
+      ],
+      "productID" : "pakiet_6m",
+      "referenceName" : "Pakiet 6 miesięcy",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6740000000",
+    "_developerTeamID" : "",
+    "_locale" : "pl",
+    "_storefront" : "POL"
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
